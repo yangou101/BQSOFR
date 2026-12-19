@@ -155,3 +155,7 @@ RStan also requires a compatible C++ toolchain.
 **Yang Ou**  
 Indiana University Bloomington  
 Email: [yangou@iu.edu](mailto:yangou@iu.edu)
+
+**Roger S. Zoh**  
+Indiana University Bloomington  
+Email: [rszoh@iu.edu](mailto:rszoh@iu.edu)
