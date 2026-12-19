@@ -69,9 +69,9 @@ The study considers three approaches:
 
 The joint approach models the repeated functional measurements and the outcome together, treating the underlying functional exposure as latent and accounting for uncertainty within the joint model.
 
-### Two-Stage Regression Calibration (RC)
+### Two-Stage Regression Calibration (BQ-MEM)
 
-The two-stage approach first estimates the underlying functional exposure using a mixed-effects-model-based correction. The estimated curves are then treated as fixed inputs to Bayesian functional quantile regression. The application code uses FUI-corrected curves for this approach.
+The two-stage approach first estimates the underlying functional exposure using a mixed-effects-model-based correction. The estimated curves are then treated as fixed inputs to Bayesian functional quantile regression. The application code uses MEM corrected curves for this approach.
 
 ### Naive Analysis
 
