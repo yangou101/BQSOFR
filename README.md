@@ -143,6 +143,13 @@ RStan also requires a compatible C++ toolchain.
 
 ---
 
+## Code contributors
+
+- Yang Ou
+- Roger S. Zoh
+
+---
+
 ## Contact
 
 **Yang Ou**  
